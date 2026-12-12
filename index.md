@@ -4,7 +4,7 @@ title: Hi!
 description: "Yuma's Academic Website"
 ---
 
-I am a PhD Candidate at the [University of Ottawa](https://www.uottawa.ca/en), and I am supervised by [Teresa Scassa](https://teresascassa.ca/#) and [Jennifer Chandler](https://www.jenniferchandler.ca/).
+My name is Yuma Wu, though you may also find some of my work filed under my Chinese name, Guan Yue (观乐). I am a PhD Candidate at the [University of Ottawa](https://www.uottawa.ca/en), and I am supervised by [Teresa Scassa](https://teresascassa.ca/#) and [Jennifer Chandler](https://www.jenniferchandler.ca/).
 I hold a B.Sc. in Computer Science and J.D. from the [University of British Columbia](https://www.ubc.ca/) as well as a LL.M. in Technology Policy from [Georgetown University](https://www.georgetown.edu/).
 
 My current research explores the impact and regulation of artificial sociality in topics such as:
